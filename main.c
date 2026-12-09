@@ -9,6 +9,6 @@ int main() {
     tien = 15000 + (d-1) * 13000;
   }else{
     tien = 15000 + 52000 + (d-5) * 11000;
-  }printf("%lld", (long long), tien);
+  }printf("%lld", (long long) tien);
   return 0;
 }
