@@ -6,6 +6,6 @@ int main() {
   int S=0;
   for(int i=1; i<=n; i++){
     S+=i;
-  }
+  }printf("%d", S);
   return 0;
 }
