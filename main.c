@@ -18,12 +18,12 @@ int main() {
     songay = 28;
   }else if(m == 4 || m == 6 || m == 9 || m == 11){
     songay = 30;
-  }else if(m>=1 && m<=12){
+  }else if(m >= 1 && m <= 12){
     songay = 31;
   }else{
     songay = 0;
   }
-  if(d>=1 && d<=songay){
+  if(d >= 1 && d <= songay){
     printf("VALID\n");
   }else{
     printf("INVALID\n");
