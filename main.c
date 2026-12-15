@@ -5,17 +5,17 @@ int main() {
   int abs;
   scanf("%lf%lf%lf", &gpa, &min, &abs);
   if(abs > 3){
-    printf("FAIL_ATTENDANCE");
+    printf("FAIL_ATTENDANCE\n");
   }else if(min < 4.0){
-    printf("FAIL_SUBJECT");
+    printf("FAIL_SUBJECT\n");
   }else if(gpa >= 8.0 && min >= 7.0){
-    printf("EXCELLENT");
+    printf("EXCELLENT\n");
   }else if(gpa >= 6.5 && min >= 5.0){
-    printf("GOOD");
+    printf("GOOD\n");
   }else if(gpa >= 5.0 && min >= 4.0){
-    printf("PASS");
+    printf("PASS\n");
   }else{
-    printf("FAIL");
+    printf("FAIL\n");
   }
   return 0;
 }
