@@ -23,5 +23,10 @@ int main() {
   }else{
     songay = 0;
   }
+  if(d>=1 && d<=songay){
+    printf("VALID\n");
+  }else{
+    printf("INVALID\n");
+  }
   return 0;
 }
