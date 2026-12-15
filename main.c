@@ -2,8 +2,8 @@
 
 int main() {
   double gpa, min;
-  int abs;
-  scanf("%lf%lf%lf", &gpa, &min, &abs);
+  int vang;
+  scanf("%lf%lf%lf", &gpa, &min, &vang);
   if(abs > 3){
     printf("FAIL_ATTENDANCE\n");
   }else if(min < 4.0){
