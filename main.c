@@ -24,9 +24,9 @@ int main() {
     songay = 0;
   }
   if(d>=1 && d<=songay){
-    printf("VALID\n");
-  }else{
     printf("INVALID\n");
+  }else{
+    printf("VALID\n");
   }
   return 0;
 }
