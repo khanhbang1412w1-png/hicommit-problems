@@ -1,14 +1,14 @@
 #include <stdio.h>
 
 int main() {
-  int n, z;
+  int n, x;
   int duong=0, am=0, khong=0;
   scanf("%d", &n);
   for(int i=0;i<n;i++){
-    scanf("%d", &z);
-    if(z>0){
+    scanf("%d", &x);
+    if(x>0){
       duong++;
-    }else if(z<0){
+    }else if(x<0){
       am++;
     }else{
       khong++;
