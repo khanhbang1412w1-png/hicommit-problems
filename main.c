@@ -14,6 +14,6 @@ int main() {
       khong++;
     }
   }
-  printf("%d%d%d", duong, am, khong);
+  printf("%d %d %d", duong, am, khong);
   return 0;
 }
