@@ -1,7 +1,19 @@
 #include <stdio.h>
 
 int main() {
-  int n;
+  int n, i;
   scanf("%d", &n);
+  if(n<2){
+    printf("NO");
+  }else{
+    for(i=2;i*i<=1;i++){
+      if (n%i==0)Ơ
+      break;
+    }
+  }if(i*i>n){
+    printf("YES");
+  }else{
+    printf("NO");
+  }
   return 0;
 }
