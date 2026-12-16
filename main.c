@@ -3,5 +3,9 @@
 int main() {
   int n, dem = 0;
   scanf("%d", n);
+  do{
+    dem++;
+    n/=10;
+  }while(n>10);
   return 0;
 }
