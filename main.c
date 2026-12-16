@@ -7,8 +7,9 @@ int main() {
     printf("NO");
   }else{
     for(i=2;i*i<=1;i++){
-      if (n%i==0)Ơ
+      if (n%i==0){
       break;
+      }
     }
   }if(i*i>n){
     printf("YES");
