@@ -7,6 +7,6 @@ int main() {
     int r = a%b;
     a=b;
     b=r;
-  }
+  }printf("%d", b);
   return 0;
 }
